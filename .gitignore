@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+data*.csv
+*.npy
+*.npz
+
+# экспортированные графики
+exported_*.png
+exported_*.pdf
+*.pdf
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
